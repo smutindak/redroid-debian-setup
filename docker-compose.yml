@@ -1,0 +1,55 @@
+services:
+  redroid1:
+    image: redroid/redroid:12.0.0_64only-latest
+    container_name: redroid1
+    privileged: true
+    pull_policy: always
+    ports:
+      - "5555:5555"
+    volumes:
+      - ~/data1:/data
+      - /dev/binder1:/dev/binder
+      - /dev/binder2:/dev/hwbinder
+      - /dev/binder3:/dev/vndbinder
+    command:
+      - androidboot.redroid_width=1440
+      - androidboot.redroid_height=3120
+      - androidboot.redroid_dpi=560
+      - androidboot.redroid_gpu_mode=host
+
+  redroid2:
+    image: redroid/redroid:12.0.0_64only-latest
+    container_name: redroid2
+    privileged: true
+    pull_policy: always
+    ports:
+      - "5556:5555"
+    volumes:
+      - ~/data2:/data
+      - /dev/binder4:/dev/binder
+      - /dev/binder5:/dev/hwbinder
+      - /dev/binder6:/dev/vndbinder
+    command:
+      - androidboot.redroid_width=1440
+      - androidboot.redroid_height=3120
+      - androidboot.redroid_dpi=560
+      - androidboot.redroid_gpu_mode=host
+
+  redroid3:
+    image: redroid/redroid:12.0.0_64only-latest
+    container_name: redroid3
+    privileged: true
+    pull_policy: always
+    ports:
+      - "5557:5555"
+    volumes:
+      - ~/data3:/data
+      - /dev/binder7:/dev/binder
+      - /dev/binder8:/dev/hwbinder
+      - /dev/binder9:/dev/vndbinder
+    command:
+      - androidboot.redroid_width=1440
+      - androidboot.redroid_height=3120
+      - androidboot.redroid_dpi=560
+      - androidboot.redroid_gpu_mode=host
+
